@@ -3,10 +3,17 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Power",
+            "request": "launch",
+            "mainClass": "Power",
+            "projectName": "Power_29eb81c2"
+        },
+        {
+            "type": "java",
             "name": "main",
             "request": "launch",
             "mainClass": "Power",
             "projectName": "PowerProject"
-     }
+        }
     ]
 }
